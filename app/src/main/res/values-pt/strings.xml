@@ -1,0 +1,180 @@
+<resources>
+    <string name="app_name">First Try</string>
+    <string name="home">Início</string>
+    <string name="statistics">Estatísticas</string>
+    <string name="workout">Treino</string>
+    <string name="setting">Definições</string>
+    <string name="settings">Definições</string>
+    <string name="login">Entrar</string>
+    <string name="signup">Registar</string>
+    <string name="menu">Menu</string>
+    <string name="toggle_theme">Alternar Tema</string>
+    <string name="select">Selecione...</string>
+    <string name="collapse">Recolher</string>
+    <string name="expand">Expandir</string>
+    <string name="minus_1_hour">-1h</string>
+    <string name="plus_1_hour">+1h</string>
+    <string name="minus_10_minutes">-10m</string>
+    <string name="minus_1_minute">-1m</string>
+    <string name="plus_1_minute">+1m</string>
+    <string name="plus_10_minutes">+10m</string>
+    <string name="minus_10_seconds">-10s</string>
+    <string name="minus_1_second">-1s</string>
+    <string name="plus_1_second">+1s</string>
+    <string name="plus_10_seconds">+10s</string>
+    <string name="reset">Reset</string>
+    <string name="minus">-</string>
+    <string name="plus">+</string>
+    <string name="login_with">Entrar com %1$s</string>
+    <string name="settings_account_management">Gestão de Conta</string>
+    <string name="settings_notifications_and_sounds">Notificações e Sons</string>
+    <string name="settings_privacy_and_security">Privacidade e Segurança</string>
+    <string name="settings_help_and_about">Ajuda e Sobre</string>
+    <string name="language">Idioma</string>
+    <string name="choose_language">Escolher Idioma</string>
+    <string name="english">Inglês</string>
+    <string name="portuguese">Português</string>
+    <string name="dark_theme">Tema Escuro</string>
+    <string name="search_settings">Pesquisar nas definições</string>
+    <string name="user_name_placeholder">Nome do Utilizador</string>
+    <string name="manage_account_description">Gerir conta, dados e planos</string>
+    <string name="navigate_to_profile">Navegar para o Perfil</string>
+    <string name="app_preferences">Preferências da App</string>
+    <string name="general">Geral</string>
+    <string name="information_and_support">Informação e Suporte</string>
+    <string name="logout">Sair</string>
+    <string name="app_version">Versão da App v1.0.2</string>
+    <string name="profile_picture">Foto de Perfil</string>
+    <string name="account">Conta</string>
+    <string name="edit_profile">Editar Perfil</string>
+    <string name="change_password">Mudar Palavra-passe</string>
+    <string name="points_scored">Pontos</string>
+    <string name="athlete">Atleta</string>
+    <string name="player_card">Ficha de Atleta</string>
+    <string name="position">Posição</string>
+    <string name="height">Altura</string>
+    <string name="weight">Peso</string>
+    <string name="jersey_number">Camisola nº</string>
+    <string name="dominant_hand">Mão Dominante</string>
+    <string name="performance_summary">Resumo de Desempenho</string>
+    <string name="favorite_exercise">Exercício Favorito</string>
+    <string name="social">Social</string>
+    <string name="friends">Amigos (%s)</string>
+    <string name="groups">Grupos (%s)</string>
+    <string name="default_web_client_id">738736037748</string>
+    <string name="loading">Carregando</string>
+    <string name="create_your_account">Crie sua conta</string>
+    <string name="join_the_game_now">Junte-se ao jogo agora mesmo</string>
+    <string name="full_name">Nome Completo</string>
+    <string name="email">Email</string>
+    <string name="password">Palavra-passe</string>
+    <string name="confirm_password">Confirmar Palavra-passe</string>
+    <string name="register">CADASTRAR</string>
+    <string name="or_register_with">ou cadastre com</string>
+    <string name="google">Google</string>
+    <string name="github">GitHub</string>
+    <string name="already_have_an_account">Já tem uma conta? </string>
+    <string name="welcome_back">Bem-vindo de volta</string>
+    <string name="login_to_continue">Inicie sessão na sua conta para continuar</string>
+    <string name="login_button">ENTRAR</string>
+    <string name="or_continue_with">ou continue com</string>
+    <string name="no_account">"Não tem uma conta? "</string>
+    <string name="sign_up_now">Inscreva-se</string>
+    <string name="system_default">Padrão do Sistema</string>
+    <string name="email_verification_screen">tela de verificação de email</string>
+    <string name="workout_details">Detalhes do treino</string>
+    <string name="exercise_details">Detalhes do exercício</string>
+    <string name="add_workout">Adicionar treino</string>
+    <string name="exercise">Exercício</string>
+    <string name="add_exercise">Adicionar exercício</string>
+
+    <!-- Help and About -->
+    <string name="support">Suporte</string>
+    <string name="faq">FAQ (Perguntas Frequentes)</string>
+    <string name="contact_us">Fale Conosco / Chat</string>
+    <string name="report_a_problem">Relatar um Problema (Bug Report)</string>
+    <string name="legal">Legal</string>
+    <string name="privacy_policy">Política de Privacidade</string>
+    <string name="terms_of_service">Termos de Serviço</string>
+    <string name="open_source_licenses">Licenças de Código Aberto</string>
+    <string name="engagement">Engajamento</string>
+    <string name="rate_the_app">Avalie a App</string>
+    <string name="social_media">Redes Sociais</string>
+
+    <!-- Account Management -->
+    <string name="delete_account">Excluir Conta</string>
+    <string name="delete_account_confirmation">Tem certeza de que deseja excluir sua conta permanentemente? Esta ação não pode ser desfeita.</string>
+    <string name="delete">Excluir</string>
+    <string name="public_profile">Perfil Público</string>
+    <string name="edit_profile_photo_name_bio">Editar Perfil (Foto, Nome, Bio)</string>
+    <string name="account_data">Dados da Conta</string>
+    <string name="personal_data_email_phone_birth">Dados Pessoais (E-mail, Telefone, Nascimento)</string>
+    <string name="linked_accounts_google_apple_fb">Contas Vinculadas (Google, Apple, FB)</string>
+    <string name="financial">Financeiro</string>
+    <string name="subscription_plans">Assinatura/Planos (Status, Pagamento, Histórico)</string>
+    <string name="danger_zone">Zona de Perigo</string>
+
+    <!-- Notifications and Sounds -->
+    <string name="alerts">Alertas</string>
+    <string name="push_notifications">Notificações Push</string>
+    <string name="preferences">Preferências</string>
+    <string name="sound_and_vibration">Som e Vibração</string>
+
+    <!-- Privacy and Security -->
+    <string name="login_and_access">Login e Acesso</string>
+    <string name="two_factor_authentication">Autenticação de Dois Fatores (2FA)</string>
+    <string name="biometric_authentication">Autenticação Biométrica (FaceID/TouchID)</string>
+    <string name="sessions">Sessões</string>
+    <string name="connected_devices">Dispositivos Conectados</string>
+    <string name="social_privacy">Privacidade Social</string>
+    <string name="profile_visibility">Visibilidade do Perfil (Público/Privado)</string>
+    <string name="blocked_users">Usuários Bloqueados</string>
+    <string name="system_permissions">Permissões do Sistema</string>
+    <string name="manage_permissions">Gerir permissões</string>
+
+    <!-- Profile -->
+    <string name="profile">Perfil</string>
+    <string name="profile_picture_description">Foto de perfil</string>
+    <string name="no_bio">Sem biografia...</string>
+    <string name="player_card_title">Cartão de Jogador</string>
+    <string name="performance_summary_title">Resumo de Performance</string>
+    <string name="unit_meter">%1$s m</string>
+    <string name="unit_kg">%1$s kg</string>
+    <string name="dominant_hand_short">Mão Dom.</string>
+    <string name="workouts_completed">Treinos</string>
+    <string name="hours_trained">Horas</string>
+
+    <!-- Workout Details -->
+    <string name="list_title">Lista de Exercícios</string>
+
+    <!-- Workout -->
+    <string name="workout_library">Biblioteca</string>
+    <string name="workout_my_workouts">Meus Treinos</string>
+    <string name="workout_create_new">Criar novo treino</string>
+
+    <!-- Add/Edit Workout -->
+    <string name="add_workout_name_label">Nome do Treino</string>
+    <string name="add_workout_description_label">Descrição (Opcional)</string>
+    <string name="add_workout_main_category_dropdown">Categoria Principal</string>
+    <string name="add_workout_difficulty_dropdown">Dificuldade</string>
+    <string name="add_workout_estimated_duration">Duração Estimada</string>
+    <string name="add_workout_total_time">Tempo total</string>
+    <string name="add_workout_exercises_header">Exercícios (%d)</string>
+    <string name="add_workout_filter_button">Filtrar</string>
+    <string name="add_workout_add_button">Adicionar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="add_workout_save_button">Salvar</string>
+    <string name="add_workout_exercise_selection_dialog_title">Selecionar Exercícios</string>
+    <string name="add_workout_no_exercises_found">Nenhum exercício encontrado.</string>
+    <string name="add_workout_filter_dialog_title">Filtrar Exercícios</string>
+    <string name="add_workout_filter_dialog_category">Categoria</string>
+    <string name="add_workout_filter_dialog_difficulty">Dificuldade</string>
+    <string name="add_workout_filter_dialog_method">Método de Avaliação</string>
+    <string name="add_workout_filter_dialog_origin">Origem</string>
+    <string name="add_workout_filter_dialog_others_all">Qualquer</string>
+    <string name="add_workout_filter_dialog_origin_all">Todos</string>
+    <string name="add_workout_filter_dialog_origin_user">Meus Exercícios</string>
+    <string name="add_workout_filter_dialog_origin_native">Padrão</string>
+    <string name="add_workout_filter_dialog_clear_button">Limpar Filtros</string>
+    <string name="add_workout_filter_dialog_apply_button">Aplicar</string>
+</resources>
